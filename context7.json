@@ -1,0 +1,5 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "iso-4217",
+  "description": "The current ISO 4217 currency and funds list as SIX Group, the maintenance agency, publishes it: 178 alphabetic codes with their numeric codes, minor units and countries, plus the date that list states for itself, so a program can tell how old its currency table is. byCode, byNumber, byCountry, minorUnits (null, not 0, where the list prints N.A.), isFund, isCurrent."
+}

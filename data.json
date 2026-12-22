@@ -1,0 +1,1901 @@
+{
+ "source": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+ "source_name": "SIX Group (the ISO 4217 maintenance agency), list one: current currency and funds codes",
+ "published": "2026-09-17",
+ "built": "2026-12-22",
+ "currencies": [
+  {
+   "code": "AED",
+   "currency": "UAE Dirham",
+   "number": "784",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "UNITED ARAB EMIRATES (THE)"
+   ]
+  },
+  {
+   "code": "AFN",
+   "currency": "Afghani",
+   "number": "971",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "AFGHANISTAN"
+   ]
+  },
+  {
+   "code": "ALL",
+   "currency": "Lek",
+   "number": "008",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "ALBANIA"
+   ]
+  },
+  {
+   "code": "AMD",
+   "currency": "Armenian Dram",
+   "number": "051",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "ARMENIA"
+   ]
+  },
+  {
+   "code": "AOA",
+   "currency": "Kwanza",
+   "number": "973",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "ANGOLA"
+   ]
+  },
+  {
+   "code": "ARS",
+   "currency": "Argentine Peso",
+   "number": "032",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "ARGENTINA"
+   ]
+  },
+  {
+   "code": "AUD",
+   "currency": "Australian Dollar",
+   "number": "036",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "AUSTRALIA",
+    "CHRISTMAS ISLAND",
+    "COCOS (KEELING) ISLANDS (THE)",
+    "HEARD ISLAND AND McDONALD ISLANDS",
+    "KIRIBATI",
+    "NAURU",
+    "NORFOLK ISLAND",
+    "TUVALU"
+   ]
+  },
+  {
+   "code": "AWG",
+   "currency": "Aruban Florin",
+   "number": "533",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "ARUBA"
+   ]
+  },
+  {
+   "code": "AZN",
+   "currency": "Azerbaijan Manat",
+   "number": "944",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "AZERBAIJAN"
+   ]
+  },
+  {
+   "code": "BAM",
+   "currency": "Convertible Mark",
+   "number": "977",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "BOSNIA AND HERZEGOVINA"
+   ]
+  },
+  {
+   "code": "BBD",
+   "currency": "Barbados Dollar",
+   "number": "052",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "BARBADOS"
+   ]
+  },
+  {
+   "code": "BDT",
+   "currency": "Taka",
+   "number": "050",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "BANGLADESH"
+   ]
+  },
+  {
+   "code": "BHD",
+   "currency": "Bahraini Dinar",
+   "number": "048",
+   "minor_units": "3",
+   "is_fund": false,
+   "countries": [
+    "BAHRAIN"
+   ]
+  },
+  {
+   "code": "BIF",
+   "currency": "Burundi Franc",
+   "number": "108",
+   "minor_units": "0",
+   "is_fund": false,
+   "countries": [
+    "BURUNDI"
+   ]
+  },
+  {
+   "code": "BMD",
+   "currency": "Bermudian Dollar",
+   "number": "060",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "BERMUDA"
+   ]
+  },
+  {
+   "code": "BND",
+   "currency": "Brunei Dollar",
+   "number": "096",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "BRUNEI DARUSSALAM"
+   ]
+  },
+  {
+   "code": "BOB",
+   "currency": "Boliviano",
+   "number": "068",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "BOLIVIA (PLURINATIONAL STATE OF)"
+   ]
+  },
+  {
+   "code": "BOV",
+   "currency": "Mvdol",
+   "number": "984",
+   "minor_units": "2",
+   "is_fund": true,
+   "countries": [
+    "BOLIVIA (PLURINATIONAL STATE OF)"
+   ]
+  },
+  {
+   "code": "BRL",
+   "currency": "Brazilian Real",
+   "number": "986",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "BRAZIL"
+   ]
+  },
+  {
+   "code": "BSD",
+   "currency": "Bahamian Dollar",
+   "number": "044",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "BAHAMAS (THE)"
+   ]
+  },
+  {
+   "code": "BTN",
+   "currency": "Ngultrum",
+   "number": "064",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "BHUTAN"
+   ]
+  },
+  {
+   "code": "BWP",
+   "currency": "Pula",
+   "number": "072",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "BOTSWANA"
+   ]
+  },
+  {
+   "code": "BYN",
+   "currency": "Belarusian Ruble",
+   "number": "933",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "BELARUS"
+   ]
+  },
+  {
+   "code": "BZD",
+   "currency": "Belize Dollar",
+   "number": "084",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "BELIZE"
+   ]
+  },
+  {
+   "code": "CAD",
+   "currency": "Canadian Dollar",
+   "number": "124",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "CANADA"
+   ]
+  },
+  {
+   "code": "CDF",
+   "currency": "Congolese Franc",
+   "number": "976",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "CONGO (THE DEMOCRATIC REPUBLIC OF THE)"
+   ]
+  },
+  {
+   "code": "CHE",
+   "currency": "WIR Euro",
+   "number": "947",
+   "minor_units": "2",
+   "is_fund": true,
+   "countries": [
+    "SWITZERLAND"
+   ]
+  },
+  {
+   "code": "CHF",
+   "currency": "Swiss Franc",
+   "number": "756",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "LIECHTENSTEIN",
+    "SWITZERLAND"
+   ]
+  },
+  {
+   "code": "CHW",
+   "currency": "WIR Franc",
+   "number": "948",
+   "minor_units": "2",
+   "is_fund": true,
+   "countries": [
+    "SWITZERLAND"
+   ]
+  },
+  {
+   "code": "CLF",
+   "currency": "Unidad de Fomento",
+   "number": "990",
+   "minor_units": "4",
+   "is_fund": true,
+   "countries": [
+    "CHILE"
+   ]
+  },
+  {
+   "code": "CLP",
+   "currency": "Chilean Peso",
+   "number": "152",
+   "minor_units": "0",
+   "is_fund": false,
+   "countries": [
+    "CHILE"
+   ]
+  },
+  {
+   "code": "CNY",
+   "currency": "Yuan Renminbi",
+   "number": "156",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "CHINA"
+   ]
+  },
+  {
+   "code": "COP",
+   "currency": "Colombian Peso",
+   "number": "170",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "COLOMBIA"
+   ]
+  },
+  {
+   "code": "COU",
+   "currency": "Unidad de Valor Real",
+   "number": "970",
+   "minor_units": "2",
+   "is_fund": true,
+   "countries": [
+    "COLOMBIA"
+   ]
+  },
+  {
+   "code": "CRC",
+   "currency": "Costa Rican Colon",
+   "number": "188",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "COSTA RICA"
+   ]
+  },
+  {
+   "code": "CUP",
+   "currency": "Cuban Peso",
+   "number": "192",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "CUBA"
+   ]
+  },
+  {
+   "code": "CVE",
+   "currency": "Cabo Verde Escudo",
+   "number": "132",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "CABO VERDE"
+   ]
+  },
+  {
+   "code": "CZK",
+   "currency": "Czech Koruna",
+   "number": "203",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "CZECHIA"
+   ]
+  },
+  {
+   "code": "DJF",
+   "currency": "Djibouti Franc",
+   "number": "262",
+   "minor_units": "0",
+   "is_fund": false,
+   "countries": [
+    "DJIBOUTI"
+   ]
+  },
+  {
+   "code": "DKK",
+   "currency": "Danish Krone",
+   "number": "208",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "DENMARK",
+    "FAROE ISLANDS (THE)",
+    "GREENLAND"
+   ]
+  },
+  {
+   "code": "DOP",
+   "currency": "Dominican Peso",
+   "number": "214",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "DOMINICAN REPUBLIC (THE)"
+   ]
+  },
+  {
+   "code": "DZD",
+   "currency": "Algerian Dinar",
+   "number": "012",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "ALGERIA"
+   ]
+  },
+  {
+   "code": "EGP",
+   "currency": "Egyptian Pound",
+   "number": "818",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "EGYPT"
+   ]
+  },
+  {
+   "code": "ERN",
+   "currency": "Nakfa",
+   "number": "232",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "ERITREA"
+   ]
+  },
+  {
+   "code": "ETB",
+   "currency": "Ethiopian Birr",
+   "number": "230",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "ETHIOPIA"
+   ]
+  },
+  {
+   "code": "EUR",
+   "currency": "Euro",
+   "number": "978",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "ANDORRA",
+    "AUSTRIA",
+    "BELGIUM",
+    "BULGARIA",
+    "CROATIA",
+    "CYPRUS",
+    "ESTONIA",
+    "EUROPEAN UNION",
+    "FINLAND",
+    "FRANCE",
+    "FRENCH GUIANA",
+    "FRENCH SOUTHERN TERRITORIES (THE)",
+    "GERMANY",
+    "GREECE",
+    "GUADELOUPE",
+    "HOLY SEE (THE)",
+    "IRELAND",
+    "ITALY",
+    "LATVIA",
+    "LITHUANIA",
+    "LUXEMBOURG",
+    "MALTA",
+    "MARTINIQUE",
+    "MAYOTTE",
+    "MONACO",
+    "MONTENEGRO",
+    "NETHERLANDS (THE)",
+    "PORTUGAL",
+    "RÉUNION",
+    "SAINT BARTHÉLEMY",
+    "SAINT MARTIN (FRENCH PART)",
+    "SAINT PIERRE AND MIQUELON",
+    "SAN MARINO",
+    "SLOVAKIA",
+    "SLOVENIA",
+    "SPAIN",
+    "ÅLAND ISLANDS"
+   ]
+  },
+  {
+   "code": "FJD",
+   "currency": "Fiji Dollar",
+   "number": "242",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "FIJI"
+   ]
+  },
+  {
+   "code": "FKP",
+   "currency": "Falkland Islands Pound",
+   "number": "238",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "FALKLAND ISLANDS (THE) [MALVINAS]"
+   ]
+  },
+  {
+   "code": "GBP",
+   "currency": "Pound Sterling",
+   "number": "826",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "GUERNSEY",
+    "ISLE OF MAN",
+    "JERSEY",
+    "UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND (THE)"
+   ]
+  },
+  {
+   "code": "GEL",
+   "currency": "Lari",
+   "number": "981",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "GEORGIA"
+   ]
+  },
+  {
+   "code": "GHS",
+   "currency": "Ghana Cedi",
+   "number": "936",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "GHANA"
+   ]
+  },
+  {
+   "code": "GIP",
+   "currency": "Gibraltar Pound",
+   "number": "292",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "GIBRALTAR"
+   ]
+  },
+  {
+   "code": "GMD",
+   "currency": "Dalasi",
+   "number": "270",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "GAMBIA (THE)"
+   ]
+  },
+  {
+   "code": "GNF",
+   "currency": "Guinean Franc",
+   "number": "324",
+   "minor_units": "0",
+   "is_fund": false,
+   "countries": [
+    "GUINEA"
+   ]
+  },
+  {
+   "code": "GTQ",
+   "currency": "Quetzal",
+   "number": "320",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "GUATEMALA"
+   ]
+  },
+  {
+   "code": "GYD",
+   "currency": "Guyana Dollar",
+   "number": "328",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "GUYANA"
+   ]
+  },
+  {
+   "code": "HKD",
+   "currency": "Hong Kong Dollar",
+   "number": "344",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "HONG KONG"
+   ]
+  },
+  {
+   "code": "HNL",
+   "currency": "Lempira",
+   "number": "340",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "HONDURAS"
+   ]
+  },
+  {
+   "code": "HTG",
+   "currency": "Gourde",
+   "number": "332",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "HAITI"
+   ]
+  },
+  {
+   "code": "HUF",
+   "currency": "Forint",
+   "number": "348",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "HUNGARY"
+   ]
+  },
+  {
+   "code": "IDR",
+   "currency": "Rupiah",
+   "number": "360",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "INDONESIA"
+   ]
+  },
+  {
+   "code": "ILS",
+   "currency": "New Israeli Sheqel",
+   "number": "376",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "ISRAEL"
+   ]
+  },
+  {
+   "code": "INR",
+   "currency": "Indian Rupee",
+   "number": "356",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "BHUTAN",
+    "INDIA"
+   ]
+  },
+  {
+   "code": "IQD",
+   "currency": "Iraqi Dinar",
+   "number": "368",
+   "minor_units": "3",
+   "is_fund": false,
+   "countries": [
+    "IRAQ"
+   ]
+  },
+  {
+   "code": "IRR",
+   "currency": "Iranian Rial",
+   "number": "364",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "IRAN (ISLAMIC REPUBLIC OF)"
+   ]
+  },
+  {
+   "code": "ISK",
+   "currency": "Iceland Krona",
+   "number": "352",
+   "minor_units": "0",
+   "is_fund": false,
+   "countries": [
+    "ICELAND"
+   ]
+  },
+  {
+   "code": "JMD",
+   "currency": "Jamaican Dollar",
+   "number": "388",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "JAMAICA"
+   ]
+  },
+  {
+   "code": "JOD",
+   "currency": "Jordanian Dinar",
+   "number": "400",
+   "minor_units": "3",
+   "is_fund": false,
+   "countries": [
+    "JORDAN"
+   ]
+  },
+  {
+   "code": "JPY",
+   "currency": "Yen",
+   "number": "392",
+   "minor_units": "0",
+   "is_fund": false,
+   "countries": [
+    "JAPAN"
+   ]
+  },
+  {
+   "code": "KES",
+   "currency": "Kenyan Shilling",
+   "number": "404",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "KENYA"
+   ]
+  },
+  {
+   "code": "KGS",
+   "currency": "Som",
+   "number": "417",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "KYRGYZSTAN"
+   ]
+  },
+  {
+   "code": "KHR",
+   "currency": "Riel",
+   "number": "116",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "CAMBODIA"
+   ]
+  },
+  {
+   "code": "KMF",
+   "currency": "Comorian Franc",
+   "number": "174",
+   "minor_units": "0",
+   "is_fund": false,
+   "countries": [
+    "COMOROS (THE)"
+   ]
+  },
+  {
+   "code": "KPW",
+   "currency": "North Korean Won",
+   "number": "408",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "KOREA (THE DEMOCRATIC PEOPLE’S REPUBLIC OF)"
+   ]
+  },
+  {
+   "code": "KRW",
+   "currency": "Won",
+   "number": "410",
+   "minor_units": "0",
+   "is_fund": false,
+   "countries": [
+    "KOREA (THE REPUBLIC OF)"
+   ]
+  },
+  {
+   "code": "KWD",
+   "currency": "Kuwaiti Dinar",
+   "number": "414",
+   "minor_units": "3",
+   "is_fund": false,
+   "countries": [
+    "KUWAIT"
+   ]
+  },
+  {
+   "code": "KYD",
+   "currency": "Cayman Islands Dollar",
+   "number": "136",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "CAYMAN ISLANDS (THE)"
+   ]
+  },
+  {
+   "code": "KZT",
+   "currency": "Tenge",
+   "number": "398",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "KAZAKHSTAN"
+   ]
+  },
+  {
+   "code": "LAK",
+   "currency": "Lao Kip",
+   "number": "418",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "LAO PEOPLE’S DEMOCRATIC REPUBLIC (THE)"
+   ]
+  },
+  {
+   "code": "LBP",
+   "currency": "Lebanese Pound",
+   "number": "422",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "LEBANON"
+   ]
+  },
+  {
+   "code": "LKR",
+   "currency": "Sri Lanka Rupee",
+   "number": "144",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "SRI LANKA"
+   ]
+  },
+  {
+   "code": "LRD",
+   "currency": "Liberian Dollar",
+   "number": "430",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "LIBERIA"
+   ]
+  },
+  {
+   "code": "LSL",
+   "currency": "Loti",
+   "number": "426",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "LESOTHO"
+   ]
+  },
+  {
+   "code": "LYD",
+   "currency": "Libyan Dinar",
+   "number": "434",
+   "minor_units": "3",
+   "is_fund": false,
+   "countries": [
+    "LIBYA"
+   ]
+  },
+  {
+   "code": "MAD",
+   "currency": "Moroccan Dirham",
+   "number": "504",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "MOROCCO",
+    "WESTERN SAHARA"
+   ]
+  },
+  {
+   "code": "MDL",
+   "currency": "Moldovan Leu",
+   "number": "498",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "MOLDOVA (THE REPUBLIC OF)"
+   ]
+  },
+  {
+   "code": "MGA",
+   "currency": "Malagasy Ariary",
+   "number": "969",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "MADAGASCAR"
+   ]
+  },
+  {
+   "code": "MKD",
+   "currency": "Denar",
+   "number": "807",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "NORTH MACEDONIA"
+   ]
+  },
+  {
+   "code": "MMK",
+   "currency": "Kyat",
+   "number": "104",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "MYANMAR"
+   ]
+  },
+  {
+   "code": "MNT",
+   "currency": "Tugrik",
+   "number": "496",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "MONGOLIA"
+   ]
+  },
+  {
+   "code": "MOP",
+   "currency": "Pataca",
+   "number": "446",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "MACAO"
+   ]
+  },
+  {
+   "code": "MRU",
+   "currency": "Ouguiya",
+   "number": "929",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "MAURITANIA"
+   ]
+  },
+  {
+   "code": "MUR",
+   "currency": "Mauritius Rupee",
+   "number": "480",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "MAURITIUS"
+   ]
+  },
+  {
+   "code": "MVR",
+   "currency": "Rufiyaa",
+   "number": "462",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "MALDIVES"
+   ]
+  },
+  {
+   "code": "MWK",
+   "currency": "Malawi Kwacha",
+   "number": "454",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "MALAWI"
+   ]
+  },
+  {
+   "code": "MXN",
+   "currency": "Mexican Peso",
+   "number": "484",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "MEXICO"
+   ]
+  },
+  {
+   "code": "MXV",
+   "currency": "Mexican Unidad de Inversion (UDI)",
+   "number": "979",
+   "minor_units": "2",
+   "is_fund": true,
+   "countries": [
+    "MEXICO"
+   ]
+  },
+  {
+   "code": "MYR",
+   "currency": "Malaysian Ringgit",
+   "number": "458",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "MALAYSIA"
+   ]
+  },
+  {
+   "code": "MZN",
+   "currency": "Mozambique Metical",
+   "number": "943",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "MOZAMBIQUE"
+   ]
+  },
+  {
+   "code": "NAD",
+   "currency": "Namibia Dollar",
+   "number": "516",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "NAMIBIA"
+   ]
+  },
+  {
+   "code": "NGN",
+   "currency": "Naira",
+   "number": "566",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "NIGERIA"
+   ]
+  },
+  {
+   "code": "NIO",
+   "currency": "Cordoba Oro",
+   "number": "558",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "NICARAGUA"
+   ]
+  },
+  {
+   "code": "NOK",
+   "currency": "Norwegian Krone",
+   "number": "578",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "BOUVET ISLAND",
+    "NORWAY",
+    "SVALBARD AND JAN MAYEN"
+   ]
+  },
+  {
+   "code": "NPR",
+   "currency": "Nepalese Rupee",
+   "number": "524",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "NEPAL"
+   ]
+  },
+  {
+   "code": "NZD",
+   "currency": "New Zealand Dollar",
+   "number": "554",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "COOK ISLANDS (THE)",
+    "NEW ZEALAND",
+    "NIUE",
+    "PITCAIRN",
+    "TOKELAU"
+   ]
+  },
+  {
+   "code": "OMR",
+   "currency": "Rial Omani",
+   "number": "512",
+   "minor_units": "3",
+   "is_fund": false,
+   "countries": [
+    "OMAN"
+   ]
+  },
+  {
+   "code": "PAB",
+   "currency": "Balboa",
+   "number": "590",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "PANAMA"
+   ]
+  },
+  {
+   "code": "PEN",
+   "currency": "Sol",
+   "number": "604",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "PERU"
+   ]
+  },
+  {
+   "code": "PGK",
+   "currency": "Kina",
+   "number": "598",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "PAPUA NEW GUINEA"
+   ]
+  },
+  {
+   "code": "PHP",
+   "currency": "Philippine Peso",
+   "number": "608",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "PHILIPPINES (THE)"
+   ]
+  },
+  {
+   "code": "PKR",
+   "currency": "Pakistan Rupee",
+   "number": "586",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "PAKISTAN"
+   ]
+  },
+  {
+   "code": "PLN",
+   "currency": "Zloty",
+   "number": "985",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "POLAND"
+   ]
+  },
+  {
+   "code": "PYG",
+   "currency": "Guarani",
+   "number": "600",
+   "minor_units": "0",
+   "is_fund": false,
+   "countries": [
+    "PARAGUAY"
+   ]
+  },
+  {
+   "code": "QAR",
+   "currency": "Qatari Rial",
+   "number": "634",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "QATAR"
+   ]
+  },
+  {
+   "code": "RON",
+   "currency": "Romanian Leu",
+   "number": "946",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "ROMANIA"
+   ]
+  },
+  {
+   "code": "RSD",
+   "currency": "Serbian Dinar",
+   "number": "941",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "SERBIA"
+   ]
+  },
+  {
+   "code": "RUB",
+   "currency": "Russian Ruble",
+   "number": "643",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "RUSSIAN FEDERATION (THE)"
+   ]
+  },
+  {
+   "code": "RWF",
+   "currency": "Rwanda Franc",
+   "number": "646",
+   "minor_units": "0",
+   "is_fund": false,
+   "countries": [
+    "RWANDA"
+   ]
+  },
+  {
+   "code": "SAR",
+   "currency": "Saudi Riyal",
+   "number": "682",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "SAUDI ARABIA"
+   ]
+  },
+  {
+   "code": "SBD",
+   "currency": "Solomon Islands Dollar",
+   "number": "090",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "SOLOMON ISLANDS"
+   ]
+  },
+  {
+   "code": "SCR",
+   "currency": "Seychelles Rupee",
+   "number": "690",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "SEYCHELLES"
+   ]
+  },
+  {
+   "code": "SDG",
+   "currency": "Sudanese Pound",
+   "number": "938",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "SUDAN (THE)"
+   ]
+  },
+  {
+   "code": "SEK",
+   "currency": "Swedish Krona",
+   "number": "752",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "SWEDEN"
+   ]
+  },
+  {
+   "code": "SGD",
+   "currency": "Singapore Dollar",
+   "number": "702",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "SINGAPORE"
+   ]
+  },
+  {
+   "code": "SHP",
+   "currency": "Saint Helena Pound",
+   "number": "654",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "SAINT HELENA, ASCENSION AND TRISTAN DA CUNHA"
+   ]
+  },
+  {
+   "code": "SLE",
+   "currency": "Leone",
+   "number": "925",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "SIERRA LEONE"
+   ]
+  },
+  {
+   "code": "SOS",
+   "currency": "Somali Shilling",
+   "number": "706",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "SOMALIA"
+   ]
+  },
+  {
+   "code": "SRD",
+   "currency": "Surinam Dollar",
+   "number": "968",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "SURINAME"
+   ]
+  },
+  {
+   "code": "SSP",
+   "currency": "South Sudanese Pound",
+   "number": "728",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "SOUTH SUDAN"
+   ]
+  },
+  {
+   "code": "STN",
+   "currency": "Dobra",
+   "number": "930",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "SAO TOME AND PRINCIPE"
+   ]
+  },
+  {
+   "code": "SVC",
+   "currency": "El Salvador Colon",
+   "number": "222",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "EL SALVADOR"
+   ]
+  },
+  {
+   "code": "SYP",
+   "currency": "Syrian Pound",
+   "number": "760",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "SYRIAN ARAB REPUBLIC"
+   ]
+  },
+  {
+   "code": "SZL",
+   "currency": "Lilangeni",
+   "number": "748",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "ESWATINI"
+   ]
+  },
+  {
+   "code": "THB",
+   "currency": "Baht",
+   "number": "764",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "THAILAND"
+   ]
+  },
+  {
+   "code": "TJS",
+   "currency": "Somoni",
+   "number": "972",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "TAJIKISTAN"
+   ]
+  },
+  {
+   "code": "TMT",
+   "currency": "Turkmenistan New Manat",
+   "number": "934",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "TURKMENISTAN"
+   ]
+  },
+  {
+   "code": "TND",
+   "currency": "Tunisian Dinar",
+   "number": "788",
+   "minor_units": "3",
+   "is_fund": false,
+   "countries": [
+    "TUNISIA"
+   ]
+  },
+  {
+   "code": "TOP",
+   "currency": "Pa’anga",
+   "number": "776",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "TONGA"
+   ]
+  },
+  {
+   "code": "TRY",
+   "currency": "Turkish Lira",
+   "number": "949",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "TÜRKİYE"
+   ]
+  },
+  {
+   "code": "TTD",
+   "currency": "Trinidad and Tobago Dollar",
+   "number": "780",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "TRINIDAD AND TOBAGO"
+   ]
+  },
+  {
+   "code": "TWD",
+   "currency": "New Taiwan Dollar",
+   "number": "901",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "TAIWAN (PROVINCE OF CHINA)"
+   ]
+  },
+  {
+   "code": "TZS",
+   "currency": "Tanzanian Shilling",
+   "number": "834",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "TANZANIA, UNITED REPUBLIC OF"
+   ]
+  },
+  {
+   "code": "UAH",
+   "currency": "Hryvnia",
+   "number": "980",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "UKRAINE"
+   ]
+  },
+  {
+   "code": "UGX",
+   "currency": "Uganda Shilling",
+   "number": "800",
+   "minor_units": "0",
+   "is_fund": false,
+   "countries": [
+    "UGANDA"
+   ]
+  },
+  {
+   "code": "USD",
+   "currency": "US Dollar",
+   "number": "840",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "AMERICAN SAMOA",
+    "BONAIRE, SINT EUSTATIUS AND SABA",
+    "BRITISH INDIAN OCEAN TERRITORY (THE)",
+    "ECUADOR",
+    "EL SALVADOR",
+    "GUAM",
+    "HAITI",
+    "MARSHALL ISLANDS (THE)",
+    "MICRONESIA (FEDERATED STATES OF)",
+    "NORTHERN MARIANA ISLANDS (THE)",
+    "PALAU",
+    "PANAMA",
+    "PUERTO RICO",
+    "TIMOR-LESTE",
+    "TURKS AND CAICOS ISLANDS (THE)",
+    "UNITED STATES MINOR OUTLYING ISLANDS (THE)",
+    "UNITED STATES OF AMERICA (THE)",
+    "VIRGIN ISLANDS (BRITISH)",
+    "VIRGIN ISLANDS (U.S.)"
+   ]
+  },
+  {
+   "code": "USN",
+   "currency": "US Dollar (Next day)",
+   "number": "997",
+   "minor_units": "2",
+   "is_fund": true,
+   "countries": [
+    "UNITED STATES OF AMERICA (THE)"
+   ]
+  },
+  {
+   "code": "UYI",
+   "currency": "Uruguay Peso en Unidades Indexadas (UI)",
+   "number": "940",
+   "minor_units": "0",
+   "is_fund": true,
+   "countries": [
+    "URUGUAY"
+   ]
+  },
+  {
+   "code": "UYU",
+   "currency": "Peso Uruguayo",
+   "number": "858",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "URUGUAY"
+   ]
+  },
+  {
+   "code": "UYW",
+   "currency": "Unidad Previsional",
+   "number": "927",
+   "minor_units": "4",
+   "is_fund": true,
+   "countries": [
+    "URUGUAY"
+   ]
+  },
+  {
+   "code": "UZS",
+   "currency": "Uzbekistan Sum",
+   "number": "860",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "UZBEKISTAN"
+   ]
+  },
+  {
+   "code": "VED",
+   "currency": "Bolívar Soberano",
+   "number": "926",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "VENEZUELA (BOLIVARIAN REPUBLIC OF)"
+   ]
+  },
+  {
+   "code": "VES",
+   "currency": "Bolívar Soberano",
+   "number": "928",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "VENEZUELA (BOLIVARIAN REPUBLIC OF)"
+   ]
+  },
+  {
+   "code": "VND",
+   "currency": "Dong",
+   "number": "704",
+   "minor_units": "0",
+   "is_fund": false,
+   "countries": [
+    "VIET NAM"
+   ]
+  },
+  {
+   "code": "VUV",
+   "currency": "Vatu",
+   "number": "548",
+   "minor_units": "0",
+   "is_fund": false,
+   "countries": [
+    "VANUATU"
+   ]
+  },
+  {
+   "code": "WST",
+   "currency": "Tala",
+   "number": "882",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "SAMOA"
+   ]
+  },
+  {
+   "code": "XAD",
+   "currency": "Arab Accounting Dinar",
+   "number": "396",
+   "minor_units": "2",
+   "is_fund": true,
+   "countries": [
+    "ARAB MONETARY FUND"
+   ]
+  },
+  {
+   "code": "XAF",
+   "currency": "CFA Franc BEAC",
+   "number": "950",
+   "minor_units": "0",
+   "is_fund": false,
+   "countries": [
+    "CAMEROON",
+    "CENTRAL AFRICAN REPUBLIC (THE)",
+    "CHAD",
+    "CONGO (THE)",
+    "EQUATORIAL GUINEA",
+    "GABON"
+   ]
+  },
+  {
+   "code": "XAG",
+   "currency": "Silver",
+   "number": "961",
+   "minor_units": "N.A.",
+   "is_fund": false,
+   "countries": [
+    "ZZ11_Silver"
+   ]
+  },
+  {
+   "code": "XAU",
+   "currency": "Gold",
+   "number": "959",
+   "minor_units": "N.A.",
+   "is_fund": false,
+   "countries": [
+    "ZZ08_Gold"
+   ]
+  },
+  {
+   "code": "XBA",
+   "currency": "Bond Markets Unit European Composite Unit (EURCO)",
+   "number": "955",
+   "minor_units": "N.A.",
+   "is_fund": false,
+   "countries": [
+    "ZZ01_Bond Markets Unit European_EURCO"
+   ]
+  },
+  {
+   "code": "XBB",
+   "currency": "Bond Markets Unit European Monetary Unit (E.M.U.-6)",
+   "number": "956",
+   "minor_units": "N.A.",
+   "is_fund": false,
+   "countries": [
+    "ZZ02_Bond Markets Unit European_EMU-6"
+   ]
+  },
+  {
+   "code": "XBC",
+   "currency": "Bond Markets Unit European Unit of Account 9 (E.U.A.-9)",
+   "number": "957",
+   "minor_units": "N.A.",
+   "is_fund": false,
+   "countries": [
+    "ZZ03_Bond Markets Unit European_EUA-9"
+   ]
+  },
+  {
+   "code": "XBD",
+   "currency": "Bond Markets Unit European Unit of Account 17 (E.U.A.-17)",
+   "number": "958",
+   "minor_units": "N.A.",
+   "is_fund": false,
+   "countries": [
+    "ZZ04_Bond Markets Unit European_EUA-17"
+   ]
+  },
+  {
+   "code": "XCD",
+   "currency": "East Caribbean Dollar",
+   "number": "951",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "ANGUILLA",
+    "ANTIGUA AND BARBUDA",
+    "DOMINICA",
+    "GRENADA",
+    "MONTSERRAT",
+    "SAINT KITTS AND NEVIS",
+    "SAINT LUCIA",
+    "SAINT VINCENT AND THE GRENADINES"
+   ]
+  },
+  {
+   "code": "XCG",
+   "currency": "Caribbean Guilder",
+   "number": "532",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "CURAÇAO",
+    "SINT MAARTEN (DUTCH PART)"
+   ]
+  },
+  {
+   "code": "XDR",
+   "currency": "SDR (Special Drawing Right)",
+   "number": "960",
+   "minor_units": "N.A.",
+   "is_fund": false,
+   "countries": [
+    "INTERNATIONAL MONETARY FUND (IMF)"
+   ]
+  },
+  {
+   "code": "XOF",
+   "currency": "CFA Franc BCEAO",
+   "number": "952",
+   "minor_units": "0",
+   "is_fund": false,
+   "countries": [
+    "BENIN",
+    "BURKINA FASO",
+    "CÔTE D'IVOIRE",
+    "GUINEA-BISSAU",
+    "MALI",
+    "NIGER (THE)",
+    "SENEGAL",
+    "TOGO"
+   ]
+  },
+  {
+   "code": "XPD",
+   "currency": "Palladium",
+   "number": "964",
+   "minor_units": "N.A.",
+   "is_fund": false,
+   "countries": [
+    "ZZ09_Palladium"
+   ]
+  },
+  {
+   "code": "XPF",
+   "currency": "CFP Franc",
+   "number": "953",
+   "minor_units": "0",
+   "is_fund": false,
+   "countries": [
+    "FRENCH POLYNESIA",
+    "NEW CALEDONIA",
+    "WALLIS AND FUTUNA"
+   ]
+  },
+  {
+   "code": "XPT",
+   "currency": "Platinum",
+   "number": "962",
+   "minor_units": "N.A.",
+   "is_fund": false,
+   "countries": [
+    "ZZ10_Platinum"
+   ]
+  },
+  {
+   "code": "XSU",
+   "currency": "Sucre",
+   "number": "994",
+   "minor_units": "N.A.",
+   "is_fund": false,
+   "countries": [
+    "SISTEMA UNITARIO DE COMPENSACION REGIONAL DE PAGOS \"SUCRE\""
+   ]
+  },
+  {
+   "code": "XTS",
+   "currency": "Codes specifically reserved for testing purposes",
+   "number": "963",
+   "minor_units": "N.A.",
+   "is_fund": false,
+   "countries": [
+    "ZZ06_Testing_Code"
+   ]
+  },
+  {
+   "code": "XUA",
+   "currency": "ADB Unit of Account",
+   "number": "965",
+   "minor_units": "N.A.",
+   "is_fund": false,
+   "countries": [
+    "MEMBER COUNTRIES OF THE AFRICAN DEVELOPMENT BANK GROUP"
+   ]
+  },
+  {
+   "code": "XXX",
+   "currency": "The codes assigned for transactions where no currency is involved",
+   "number": "999",
+   "minor_units": "N.A.",
+   "is_fund": false,
+   "countries": [
+    "ZZ07_No_Currency"
+   ]
+  },
+  {
+   "code": "YER",
+   "currency": "Yemeni Rial",
+   "number": "886",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "YEMEN"
+   ]
+  },
+  {
+   "code": "ZAR",
+   "currency": "Rand",
+   "number": "710",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "LESOTHO",
+    "NAMIBIA",
+    "SOUTH AFRICA"
+   ]
+  },
+  {
+   "code": "ZMW",
+   "currency": "Zambian Kwacha",
+   "number": "967",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "ZAMBIA"
+   ]
+  },
+  {
+   "code": "ZWG",
+   "currency": "Zimbabwe Gold",
+   "number": "924",
+   "minor_units": "2",
+   "is_fund": false,
+   "countries": [
+    "ZIMBABWE"
+   ]
+  }
+ ],
+ "territories_with_no_currency_of_their_own": [
+  {
+   "country": "ANTARCTICA",
+   "note": "No universal currency"
+  },
+  {
+   "country": "PALESTINE, STATE OF",
+   "note": "No universal currency"
+  },
+  {
+   "country": "SOUTH GEORGIA AND THE SOUTH SANDWICH ISLANDS",
+   "note": "No universal currency"
+  }
+ ]
+}
