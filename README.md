@@ -1,10 +1,15 @@
-# iso-4217
+# iso-4217-list-one
 
 The current ISO 4217 currency and funds list, as SIX Group — the ISO 4217 maintenance agency —
-publishes it, with the date that list states for itself.
+publishes it, with the date that list states for itself. Named after SIX Group's own name for the
+file, List One.
+
+```
+npm install iso-4217-list-one
+```
 
 ```js
-const iso = require('iso-4217');
+const iso = require('iso-4217-list-one');
 
 iso.published;            // '2026-09-17' — the date SIX Group's own list states
 iso.byCode('USD');        // { code: 'USD', currency: 'US Dollar', number: '840',
@@ -17,10 +22,10 @@ iso.byCountry('Switzerland').map((r) => r.code);  // ['CHE', 'CHF', 'CHW']
 ```
 
 ```
-npx iso-4217 USD
-npx iso-4217 840
-npx iso-4217 "Switzerland"
-npx iso-4217 --json EUR
+npx iso-4217-list-one USD
+npx iso-4217-list-one 840
+npx iso-4217-list-one "Switzerland"
+npx iso-4217-list-one --json EUR
 ```
 
 ## What is in it
