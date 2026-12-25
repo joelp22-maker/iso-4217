@@ -19,13 +19,13 @@ function describe(row) {
 }
 
 if (args.includes('--help') || args.includes('-h')) {
-  console.log('iso-4217-list-one — the current ISO 4217 currency and funds list, as SIX Group publishes it');
+  console.log('currency-and-funds-list — the current ISO 4217 currency and funds list, as SIX Group publishes it');
   console.log('');
-  console.log('  npx iso-4217-list-one USD            one code');
-  console.log('  npx iso-4217-list-one 840            one numeric code');
-  console.log('  npx iso-4217-list-one "Switzerland"  every code for a country');
-  console.log('  npx iso-4217-list-one --json USD     the same as JSON');
-  console.log('  npx iso-4217-list-one                the list as a whole');
+  console.log('  npx currency-and-funds-list USD            one code');
+  console.log('  npx currency-and-funds-list 840            one numeric code');
+  console.log('  npx currency-and-funds-list "Switzerland"  every code for a country');
+  console.log('  npx currency-and-funds-list --json USD     the same as JSON');
+  console.log('  npx currency-and-funds-list                the list as a whole');
   process.exit(0);
 }
 

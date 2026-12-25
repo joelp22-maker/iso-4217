@@ -1,10 +1,10 @@
 {
-  "name": "iso-4217-list-one",
+  "name": "currency-and-funds-list",
   "version": "0.1.0",
   "description": "The current ISO 4217 currency and funds list as SIX Group, the maintenance agency, publishes it — 178 codes, their numeric codes, minor units and countries — and the date that list states for itself, so a program can tell how old its currency table is",
   "main": "index.js",
   "bin": {
-    "iso-4217-list-one": "cli.js"
+    "currency-and-funds-list": "cli.js"
   },
   "files": [
     "index.js",
@@ -31,7 +31,7 @@
   "homepage": "https://referencesource.org/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/joelp22-maker/iso-4217.git"
+    "url": "git+https://github.com/joelp22-maker/currency-and-funds-list.git"
   },
   "license": "CC0-1.0",
   "engines": {

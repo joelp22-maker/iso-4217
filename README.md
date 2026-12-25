@@ -1,15 +1,15 @@
-# iso-4217-list-one
+# currency-and-funds-list
 
 The current ISO 4217 currency and funds list, as SIX Group — the ISO 4217 maintenance agency —
-publishes it, with the date that list states for itself. Named after SIX Group's own name for the
-file, List One.
+publishes it, with the date that list states for itself. "Currency and funds list" is the standard's
+own name for it; the standard's number is ISO 4217.
 
 ```
-npm install iso-4217-list-one
+npm install currency-and-funds-list
 ```
 
 ```js
-const iso = require('iso-4217-list-one');
+const iso = require('currency-and-funds-list');
 
 iso.published;            // '2026-09-17' — the date SIX Group's own list states
 iso.byCode('USD');        // { code: 'USD', currency: 'US Dollar', number: '840',
@@ -22,10 +22,10 @@ iso.byCountry('Switzerland').map((r) => r.code);  // ['CHE', 'CHF', 'CHW']
 ```
 
 ```
-npx iso-4217-list-one USD
-npx iso-4217-list-one 840
-npx iso-4217-list-one "Switzerland"
-npx iso-4217-list-one --json EUR
+npx currency-and-funds-list USD
+npx currency-and-funds-list 840
+npx currency-and-funds-list "Switzerland"
+npx currency-and-funds-list --json EUR
 ```
 
 ## What is in it
@@ -76,7 +76,7 @@ No dependencies. Node 14 and up. CC0-1.0: the list is ISO's, the packaging is in
 
 ISO 4217 changes a few times a year, when a country renames or redenominates its money. Rebuild
 with `node -e "require('./index.js')"` after running the build script in the project that produces
-this package, or open an issue at <https://github.com/joelp22-maker/iso-4217> if the published date
+this package, or open an issue at <https://github.com/joelp22-maker/currency-and-funds-list> if the published date
 above is behind SIX Group's.
 
 Built and published by [Reference Source](https://referencesource.org/), a project whose datasets
